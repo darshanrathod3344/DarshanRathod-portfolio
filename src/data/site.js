@@ -28,5 +28,23 @@ export const STORY = [
   { big: 'SSC', when: 'Secondary', title: 'Secondary School', org: 'Shree Shubham School, Rajkot', glow: '#e08a2c', pts: [] },
 ];
 
+// blocks in the physics area: [text, colour]. An empty text makes a coin
+export const BLOCKS = [
+  ['Unity 3D', '#12535c'], ['C#', '#f2a81d'], ['', ''], ['XR Toolkit', '#2c4a94'], ['Hand tracking', '#9c3a4c'], ['Meta Quest', '#0c2426'], ['', ''],
+  ['PICO SDK', '#c07412'], ['Shaders', '#12535c'], ['Photon PUN', '#2c4a94'], ['AVPro Video', '#9c3a4c'], ['', ''], ['DOTween', '#f2a81d'], ['Upano 360°', '#12535c'],
+  ['Multiscreen sync', '#c07412'], ['Particles', '#9c3a4c'], ['', ''], ['Git', '#0c2426'], ['Scriptable Objects', '#2c4a94'],
+];
+
+// achievements a visitor can collect
+export const ACHIEVEMENTS = [
+  { id: 'lights', name: 'Lights out', how: 'You pulled the cable' },
+  { id: 'scene', name: 'Under the hood', how: 'You opened the scene view' },
+  { id: 'door', name: 'First door', how: 'You stepped into a room' },
+  { id: 'doors', name: 'Key master', how: 'You opened all four doors' },
+  { id: 'throw', name: 'Good arm', how: 'You threw a skill block' },
+  { id: 'gravity', name: 'Zero gravity', how: 'You switched gravity off' },
+  { id: 'rewind', name: 'Full rewind', how: 'You reached the start of my story' },
+];
+
 // skill card
 export const SKILLS = [['Unity 3D & 2D', 95], ['XR Interaction Toolkit', 95], ['C# scripting', 94], ['Hand tracking', 92], ['Multiscreen sync', 90], ['Photon PUN', 85]];

@@ -66,7 +66,7 @@
         </div>
         <div class="hero__fig">
           <canvas id="headset" role="img" aria-label="3D bust wearing a VR headset"></canvas>
-          <button class="chip" id="cardBtn">My skill card</button>
+          <div class="tools"><button class="chip" id="cardBtn">My skill card</button><button class="chip chip--play" id="playBtn">Scene view</button></div>
         </div>
       </div>
       <div class="hero__foot"><p>Available for Unity &amp; VR roles</p><p>Rajkot, Gujarat, India</p><p>Doors below ↓</p></div>
@@ -88,6 +88,10 @@
           <div><dt>SDKs</dt><dd>Photon PUN multiplayer, AVPro Video, Upano 360°, DOTween</dd></div>
           <div><dt>Delivery</dt><dd>Windows, Android and standalone headsets, Git, GitHub, Plastic SCM, performance tuning</dd></div>
         </dl>
+      </div>
+      <div class="kit__play">
+        <p class="wrap kit__hint"><span>Pick one up and throw it.</span><button class="btn" id="gravityBtn">Turn gravity off</button></p>
+        <div class="blocks" id="blocks" aria-hidden="true"></div>
       </div>
     </section>
 

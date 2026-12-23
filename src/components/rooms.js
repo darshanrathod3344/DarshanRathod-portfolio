@@ -1,5 +1,6 @@
 import { ROOMS } from '../data/site.js';
 import { $, $$, calm, esc, projects, view, wait } from '../utils.js';
+import { visited } from './achievements.js';
 import { menu } from './header.js';
 import { layoutCards, onScroll } from './scroll.js';
 
@@ -13,6 +14,9 @@ const clipWatch = new IntersectionObserver((es) => es.forEach((e) => {
   if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause();
 }), { threshold: 0.35 });
 
+// screens switch on when they come into view
+const powerOn = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('lit'); powerOn.unobserve(e.target); } }), { threshold: 0.45 });
+
 function renderRoom(r) {
   const list = projects.filter((p) => p.room === r.id);
   roomEl.innerHTML = `<div class="room"><h1>${esc(r.title)}</h1><p class="room__lead">${esc(r.lead)}</p><div class="room__list">` +
@@ -20,6 +24,7 @@ function renderRoom(r) {
       <ul class="tags">${p.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
       <button class="btn btn--main" data-project="${p.id}">${p.video ? 'Watch and read more' : 'Read more'} <i class="arr">→</i></button>${p.video ? '' : '<p class="pcard__note">Image shown is cover art.</p>'}</div>${device(p)}</article>`).join('') + '</div></div>';
   $$('video', roomEl).forEach((v) => clipWatch.observe(v));
+  $$('.dev', roomEl).forEach((d) => (calm ? d.classList.add('lit') : powerOn.observe(d)));
 }
 
 export function show(id) {
@@ -51,6 +56,8 @@ async function route(viaDoor) {
   if (isRoom) { jump(0); $('#main').focus({ preventScroll: true }); }
   else { const t = h.length > 1 && !h.startsWith('#/') && document.getElementById(h.slice(1)); if (t) t.scrollIntoView({ behavior: 'instant' }); else jump(homeY); }
   onScroll(); await wait(60); wipe.classList.remove('on'); busy = false;
+  if (isRoom) visited(id, ROOMS.length);
+
   const now = location.hash; if (now !== h) route();   // changed while animating
 }
 let doorClicked = null;
