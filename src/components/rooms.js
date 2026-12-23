@@ -1,7 +1,7 @@
 import { ROOMS } from '../data/site.js';
 import { $, $$, calm, esc, projects, view, wait } from '../utils.js';
 import { menu } from './header.js';
-import { onScroll } from './scroll.js';
+import { layoutCards, onScroll } from './scroll.js';
 
 const home = $('#homeView'), roomEl = $('#roomView'), wipe = $('#wipe'), back = $('#back'), doors = $('.doors');
 let homeY = 0, busy = false;
@@ -26,6 +26,7 @@ export function show(id) {
   const r = ROOMS.find((x) => x.id === id);
   if (r) { if (view.home) homeY = scrollY; renderRoom(r); } else { $$('video', roomEl).forEach((v) => clipWatch.unobserve(v)); roomEl.innerHTML = ''; }
   view.home = !r; home.hidden = !!r; roomEl.hidden = !r; back.hidden = !r;
+  layoutCards();
   document.title = r ? `${r.title} | Darshan Rathod` : 'Darshan Rathod | Unity 3D & VR Developer';
   $$('#nav a').forEach((a) => (r && a.hash === `#/${id}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
 }
