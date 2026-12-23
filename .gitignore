@@ -76,3 +76,6 @@ crashlytics-build.properties
 
 node_modules/
 .vs/
+
+# separate clone kept inside this folder
+/DarshanRathod-portfolio/
