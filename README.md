@@ -1,11 +1,26 @@
-# Darshan Rathod portfolio (new)
+# Darshan Rathod portfolio
 
-Open `index.html` in a browser. There is no build step for the site itself.
+Live: https://darshanrathod3344.github.io/DarshanRathod-portfolio/
 
-- `js/projects.js`: all project text, images, clips and videos
-- `js/app.js`: the top part holds the flip pad words, doors, story and skill card values
+## Run it
+
+```
+npm install
+npm run dev
+```
+
+`npm run build` puts the finished site in `dist/`. Opening `index.html` by double-click does not work, use `npm run dev`.
+
+Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`.
+In the repository settings, Pages > Source must be set to **GitHub Actions**.
+
+## Where things are
+
+- `src/data/projects.js`: all project text, images, clips and videos
+- `src/data/site.js`: flip pad words, doors, story and skill card values
 - `index.html`: hero, toolkit, footer and contact text
-- `css/style.css`: colours are at the top, once for light and once for dark
-- `videos/`: full videos for the popup. `clips/`: short silent loops for the cards
-- `source/headset.js`: the 3D bust. After changing it, rebuild with
-  `npm i three esbuild` and `npx esbuild source/headset.js --bundle --minify --format=iife --outfile=js/headset.js`
+- `src/index.css`: colours are at the top, once for light and once for dark
+- `src/components/`: one file per part of the page (`headset.js` is the 3D figure)
+- `public/videos/`: full videos for the popup
+- `public/clips/`: short silent loops for the cards
+- `public/images/`, `public/fonts/`, resume and favicon

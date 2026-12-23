@@ -1,8 +1,8 @@
 // All project text lives here. Edit this file to change a project.
-// video: file in the videos folder (plays in the details popup). Leave '' if there is none.
+// video: file in public/videos (plays in the details popup). Leave '' if there is none.
 // clip:  short silent loop shown on the card. Leave '' to show the image.
 // frame: 'monitor' (wide), 'lens' (square headset capture) or 'dual' (two stacked screens).
-window.PROJECTS = [
+export const PROJECTS = [
   {
     "id": "tool-spin-vr",
     "room": "vr-games",

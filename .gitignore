@@ -79,3 +79,5 @@ node_modules/
 
 # separate clone kept inside this folder
 /DarshanRathod-portfolio/
+
+dist/

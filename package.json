@@ -1,0 +1,19 @@
+{
+  "name": "darshan-rathod-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint src",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.99.0",
+    "vite": "^8.4.5"
+  }
+}

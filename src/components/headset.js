@@ -1,5 +1,4 @@
 // 3D hero: a faceless bust wearing a VR headset. It turns toward the pointer.
-// Built into js/headset.js (see README).
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
@@ -104,7 +103,7 @@ function band(rx, rz, width, thick, from, to) {
   return smooth(g.toNonIndexed(), 40);
 }
 
-window.createHeadset = function createHeadset(canvas, opts = {}) {
+export function createHeadset(canvas, opts = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: !!opts.still });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -267,4 +266,4 @@ window.createHeadset = function createHeadset(canvas, opts = {}) {
   addEventListener('pointercancel', () => { drag = null; });
   new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop())).observe(canvas);
   return { theme };
-};
+}
