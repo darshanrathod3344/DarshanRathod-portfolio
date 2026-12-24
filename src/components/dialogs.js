@@ -20,7 +20,7 @@ export const openDlg = (d) => { d.showModal(); document.body.style.overflow = 'h
 $$('dialog').forEach((d) => {
   d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) shut(d); });
   d.addEventListener('cancel', (e) => { if (d === proj && !calm) { e.preventDefault(); shut(d); } });
-  d.addEventListener('close', () => { document.body.style.overflow = ''; $$('video', d).forEach((v) => v.pause()); if (d.id === 'projModal') d.innerHTML = ''; });
+  d.addEventListener('close', () => { document.body.style.overflow = ''; $$('video', d).forEach((v) => { v.pause(); if (d === proj) { v.removeAttribute('src'); v.load(); } }); if (d === proj) d.innerHTML = ''; });
 });
 
 // project details popup
