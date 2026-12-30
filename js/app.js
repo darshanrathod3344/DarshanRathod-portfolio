@@ -12,7 +12,7 @@
       lead: 'A touch console below, a live planet above. Two screens kept in sync by one Unity build.' },
     { id: 'safety', name: 'Safety Training', title: 'Safety Training', color: '#c07412', peek: 'topsoe-vr', lens: 'drone-control-vr',
       lead: 'Simulations where people can make the mistake, see what happens and try again without the risk.' },
-    { id: 'education', name: 'Education & Tours', title: 'Education & Tours', color: '#9c3a4c', peek: 'kec-virtual-tour', lens: 'chemistry-atom-vr',
+    { id: 'education', name: 'Education & Tours', title: 'Education & Tours', color: '#9c3a4c', peek: 'building-virtual-tour', lens: 'chemistry-atom-vr',
       lead: 'Labs, lessons and 360° places that are easier to understand from the inside.' },
   ];
 

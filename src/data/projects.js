@@ -222,15 +222,15 @@ export const PROJECTS = [
     ]
   },
   {
-    "id": "kec-virtual-tour",
+    "id": "building-virtual-tour",
     "room": "education",
-    "title": "KEC Virtual Tour",
+    "title": "Building Virtual Tour",
     "category": "360° VR Campus Tour",
     "stat": "360° Hotspots",
     "frame": "monitor",
-    "image": "images/kec-virtual-tour.webp",
-    "clip": "clips/kec-virtual-tour.mp4",
-    "video": "videos/kec-virtual-tour.mp4",
+    "image": "images/building-virtual-tour.webp",
+    "clip": "clips/building-virtual-tour.mp4",
+    "video": "videos/building-virtual-tour.mp4",
     "short": "Immersive VR campus tour application powered by the Upano plugin for smooth 360° hotspot transitions, interactive maps, and simple controller navigation.",
     "full": "An intuitive 360-degree Virtual Reality campus tour designed for effortless exploration across campus locations. Built using the Upano plugin, it provides crisp panoramic transitions, interactive mini-maps, informative location hotspots, and accessible VR controller navigation.",
     "tags": [
