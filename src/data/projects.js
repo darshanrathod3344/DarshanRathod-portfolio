@@ -1,6 +1,7 @@
 // All project text lives here. Edit this file to change a project.
 // video: file in public/videos (plays in the details popup). Leave '' if there is none.
 // clip:  short silent loop shown on the card. Leave '' to show the image.
+// link:  optional { label, url }, shown as a button in the details popup.
 // frame: 'monitor' (wide), 'lens' (square headset capture) or 'dual' (two stacked screens).
 export const PROJECTS = [
   {
@@ -11,6 +12,7 @@ export const PROJECTS = [
     "stat": "100+ Levels",
     "frame": "monitor",
     "image": "images/tool-spin-vr.webp",
+    "link": { "label": "View on Meta Quest", "url": "https://www.meta.com/en-gb/experiences/tool-spin-vr-puzzle-park/25899262016409976/" },
     "clip": "",
     "video": "",
     "short": "Immersive VR puzzle game with physics-based gameplay, simple one-tap controls, 100+ dynamic levels, coin rewards, and VR amusement-park rides.",
