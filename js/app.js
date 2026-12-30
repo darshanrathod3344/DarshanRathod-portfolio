@@ -18,7 +18,7 @@
 
   const STORY = [
     { big: 'Now', when: 'Present', title: 'Unity 3D & VR developer', org: 'Moxmind Interactive, Rajkot', glow: '#f2a81d',
-      pts: ['VR apps for Oculus Quest and PICO, with controller and hand-tracking input.', 'Multiscreen setups that keep content in sync across displays and resolutions.', 'SDK work with AVPro Video, PICO, Upano and DOTween, plus multiplayer in Photon PUN.'] },
+      pts: ['VR apps for Oculus Quest and PICO, with controller and hand-tracking input.', 'Multiscreen setups that keep content in sync across displays and resolutions.', 'SDK work with AVPro Video, PICO, Upano and DOTween.'] },
     { big: '2022', when: 'May 2022', title: 'Joined Moxmind Interactive', org: 'Unity developer', glow: '#2f9b94',
       pts: ['The start of 4+ years of building VR applications, simulations and multiscreen installations in Unity.'] },
     { big: 'B.E.', when: 'Degree', title: 'B.E. in Computer Engineering', org: 'Darshan Institute of Engineering and Technology, Rajkot', glow: '#4a74c9',
@@ -27,7 +27,7 @@
     { big: 'SSC', when: 'Secondary', title: 'Secondary School', org: 'Shree Shubham School, Rajkot', glow: '#e08a2c', pts: [] },
   ];
 
-  const SKILLS = [['Unity 3D & 2D', 95], ['XR Interaction Toolkit', 95], ['C# scripting', 94], ['Hand tracking', 92], ['Multiscreen sync', 90], ['Photon PUN', 85]];
+  const SKILLS = [['Unity 3D & 2D', 95], ['XR Interaction Toolkit', 95], ['C# scripting', 94], ['Hand tracking', 92], ['Multiscreen sync', 90]];
 
   /* ---------- helpers ---------- */
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];

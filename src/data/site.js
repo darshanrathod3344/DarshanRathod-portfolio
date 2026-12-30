@@ -19,7 +19,7 @@ export const ROOMS = [
 // timeline
 export const STORY = [
   { big: 'Now', when: 'Present', title: 'Unity 3D & VR developer', org: 'Moxmind Interactive, Rajkot', glow: '#f2a81d',
-    pts: ['VR apps for Oculus Quest and PICO, with controller and hand-tracking input.', 'Multiscreen setups that keep content in sync across displays and resolutions.', 'SDK work with AVPro Video, PICO, Upano and DOTween, plus multiplayer in Photon PUN.'] },
+    pts: ['VR apps for Oculus Quest and PICO, with controller and hand-tracking input.', 'Multiscreen setups that keep content in sync across displays and resolutions.', 'SDK work with AVPro Video, PICO, Upano and DOTween.'] },
   { big: '2022', when: 'May 2022', title: 'Joined Moxmind Interactive', org: 'Unity developer', glow: '#2f9b94',
     pts: ['The start of 4+ years of building VR applications, simulations and multiscreen installations in Unity.'] },
   { big: 'B.E.', when: 'Degree', title: 'B.E. in Computer Engineering', org: 'Darshan Institute of Engineering and Technology, Rajkot', glow: '#4a74c9',
@@ -31,7 +31,7 @@ export const STORY = [
 // blocks in the physics area: [text, colour]. An empty text makes a coin
 export const BLOCKS = [
   ['Unity 3D', '#12535c'], ['C#', '#f2a81d'], ['', ''], ['XR Toolkit', '#2c4a94'], ['Hand tracking', '#9c3a4c'], ['Meta Quest', '#0c2426'], ['', ''],
-  ['PICO SDK', '#c07412'], ['Shaders', '#12535c'], ['Photon PUN', '#2c4a94'], ['AVPro Video', '#9c3a4c'], ['', ''], ['DOTween', '#f2a81d'], ['Upano 360°', '#12535c'],
+  ['PICO SDK', '#c07412'], ['Shaders', '#12535c'], ['AVPro Video', '#9c3a4c'], ['', ''], ['DOTween', '#f2a81d'], ['Upano 360°', '#12535c'],
   ['Multiscreen sync', '#c07412'], ['Particles', '#9c3a4c'], ['', ''], ['Git', '#0c2426'], ['Scriptable Objects', '#2c4a94'],
 ];
 
@@ -47,4 +47,4 @@ export const ACHIEVEMENTS = [
 ];
 
 // skill card
-export const SKILLS = [['Unity 3D & 2D', 95], ['XR Interaction Toolkit', 95], ['C# scripting', 94], ['Hand tracking', 92], ['Multiscreen sync', 90], ['Photon PUN', 85]];
+export const SKILLS = [['Unity 3D & 2D', 95], ['XR Interaction Toolkit', 95], ['C# scripting', 94], ['Hand tracking', 92], ['Multiscreen sync', 90]];
