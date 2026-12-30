@@ -30,15 +30,15 @@ export const PROJECTS = [
     ]
   },
   {
-    "id": "vadya-sangeet-vr",
+    "id": "vr-music-experience",
     "room": "vr-games",
-    "title": "Vadya Sangeet VR Application",
+    "title": "VR Music Experience – Virtual Instrument Interaction",
     "category": "VR Music & Hand Tracking",
     "stat": "7 Instruments",
     "frame": "lens",
-    "image": "images/vadya-sangeet-vr.webp",
-    "clip": "clips/vadya-sangeet-vr.mp4",
-    "video": "videos/vadya-sangeet-vr.mp4",
+    "image": "images/vr-music-experience.webp",
+    "clip": "clips/vr-music-experience.mp4",
+    "video": "videos/vr-music-experience.mp4",
     "short": "Immersive VR music application showcasing 7 traditional Indian classical instruments with natural VR hand tracking and realistic physics-based audio interaction.",
     "full": "A cultural Virtual Reality music experience celebrating traditional Indian classical instruments. Powered by VR hand tracking and realistic physics collision response, users naturally hold, strike, and pluck 7 authentic instruments with real-world playing techniques and sound fidelity.",
     "tags": [

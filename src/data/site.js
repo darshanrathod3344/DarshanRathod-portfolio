@@ -6,7 +6,7 @@ export const PAD = ['VR games', 'Safety training', 'Multiscreen', 'Virtual labs'
 
 // the four doors. peek and lens are project ids
 export const ROOMS = [
-  { id: 'vr-games', name: 'VR Games', title: 'VR Games & Music', color: '#12535c', peek: 'vadya-sangeet-vr', lens: 'tool-spin-vr',
+  { id: 'vr-games', name: 'VR Games', title: 'VR Games & Music', color: '#12535c', peek: 'vr-music-experience', lens: 'tool-spin-vr',
     lead: 'Physics-driven play for standalone headsets, with controllers or bare hands.' },
   { id: 'multiscreen', name: 'Multiscreen', title: 'Multiscreen Installations', color: '#2c4a94', peek: 'mars-terraforming', lens: 'make-your-planet',
     lead: 'A touch console below, a live planet above. Two screens kept in sync by one Unity build.' },
